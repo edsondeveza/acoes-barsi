@@ -1,0 +1,84 @@
+# -----------------------------
+# 📁 Ambiente Python / Poetry
+# -----------------------------
+.venv/
+env/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.log
+
+# Poetry
+# IMPORTANTE: mantenha o poetry.lock versionado
+# (por isso NÃO colocamos poetry.lock aqui)
+
+# -----------------------------
+# ⚙️ Streamlit
+# -----------------------------
+# NÃO ignore a pasta .streamlit (deve subir pro repo)
+# Apenas ignore o secrets local
+.streamlit/secrets.toml
+
+# -----------------------------
+# 📄 Arquivos de ambiente
+# -----------------------------
+.env
+*.env
+*.env.*
+
+# -----------------------------
+# 🧪 Testes / Coverage
+# -----------------------------
+.pytest_cache/
+.tox/
+.coverage
+coverage.xml
+htmlcov/
+
+# -----------------------------
+# 🧹 IDEs / Editor
+# -----------------------------
+.vscode/
+.vs/
+.idea/
+*.swp
+*.swo
+
+# -----------------------------
+# 📦 Sistema / OS
+# -----------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -----------------------------
+# 📊 Arquivos temporários / Exportação
+# -----------------------------
+*.tmp
+
+# Se você não quiser versionar arquivos de exportação (CSV/Excel), deixe as linhas abaixo;
+# caso queira manter algum CSV fixo no projeto, comente ou remova.
+*.csv
+*.xlsx
+*.xls
+
+# Mas permita arquivos de demonstração na pasta docs, se houver
+!docs/**/*.csv
+!docs/**/*.xlsx
+
+# -----------------------------
+# 🌐 Cache / Build
+# -----------------------------
+build/
+dist/
+*.spec
+
+# -----------------------------
+# 🤖 Jupyter / IPython
+# -----------------------------
+.ipynb_checkpoints/
+*.ipynb
