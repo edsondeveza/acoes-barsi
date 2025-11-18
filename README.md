@@ -86,18 +86,6 @@ https://acoes-barsi.streamlit.app/
 
 ---
 
-## 📊 Capturas de Tela
-
-> Adicione prints aqui quando quiser (ex.: `docs/img/dashboard.png`):
-
-```text
-docs/img/dashboard.png
-docs/img/ranking.png
-docs/img/simulador.png
-```
-
----
-
 ## 🏗 Arquitetura
 
 A arquitetura segue boas práticas de separação de camadas:
@@ -157,7 +145,6 @@ poetry run pytest -v
 ```text
 acoes_bars/
 │
-├── .env
 ├── pyproject.toml
 ├── README.md
 │
@@ -213,8 +200,7 @@ acoes_bars/
 ## 👤 Autor
 
 **Edson Deveza**  
-Analista de Suporte Técnico • Estudante de Dados
-Apaixonado por Python, dados e tecnologia.
+Analista de Suporte Técnico • Estudante de Análise de Dados e Python
 
 ---
 
