@@ -19,7 +19,6 @@ O projeto coleta dados diretamente do **Fundamentus**, realiza pré-processament
 - [✨ Visão Geral](#-visão-geral)
 - [🚀 Demonstração](#-demonstração)
 - [🛠 Funcionalidades](#-funcionalidades)
-- [📊 Capturas de Tela](#-capturas-de-tela)
 - [🏗 Arquitetura](#-arquitetura)
 - [🔧 Tecnologias](#-tecnologias)
 - [📦 Instalação](#-instalação)
